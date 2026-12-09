@@ -13,6 +13,7 @@ My e-mail is pavlov'at'mpp.mpg.de.
 * [SIAM Conference on Applied Algebraic Geometry](https://www.siam.org/conferences-events/siam-conferences/ag27/), July 19-23, 2027, Osnabrück.
 
 ## Preprints
+* [Equations for the Universal Abelian Surface](https://arxiv.org/abs/2612.13041) (with Benjamin Hollering, Felix Lotter and Bernd Sturmfels), arXiv:2612.13041, 2026.
 * [The *m*=2 Amplituhedron is a Positive Geometry](http://arxiv.org/abs/2610.27903) (with Joris Koefler and Rainer Sinn), arXiv:2610.27903, 2026.
 * [Log Canonical Models and Positive Geometries](https://arxiv.org/abs/2607.28368) (with Benjamin Hollering and Elizabeth Pratt), arXiv:2607.28368, 2026.
 * [Constraining Conformal Correlators](https://arxiv.org/abs/2605.31491) (with Viktoriia Borovik, Claire de Korte and Nathan Meurrens), arXiv:2605.31491, 2026.
