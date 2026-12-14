@@ -10,6 +10,7 @@ My e-mail is pavlov'at'mpp.mpg.de.
 
 ## Where to find me
 * [Ten Years Nonlinear Algebra](https://www.mis.mpg.de/events/series/ten-years-nonlinear-algebra), January 11-12, 2027, Leipzig.
+* [UNIVERSE+ Annual Meeting](https://www.mis.mpg.de/de/events/series/universe-annual-meeting-2027), May 23-27, 2027, Berlin. 
 * [SIAM Conference on Applied Algebraic Geometry](https://www.siam.org/conferences-events/siam-conferences/ag27/), July 19-23, 2027, Osnabrück.
 
 ## Preprints
